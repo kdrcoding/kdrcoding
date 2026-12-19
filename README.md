@@ -71,6 +71,10 @@ Free Demo at **[esysmax.com/download](https://esysmax.com/download)**, lifetime 
 | [MEGA Easy Downloader](https://github.com/kdrcoding/mega-easy-downloader) | Big MEGA downloads on Windows in one window, never starts over | ![stars](https://img.shields.io/github/stars/kdrcoding/mega-easy-downloader?style=flat-square&label=%E2%98%85&color=e8772e) |
 | [CDL Practice Quiz](https://github.com/kdrcoding/cdl-practice-quiz) | Free offline CDL practice test, no ads, no tracking | ![stars](https://img.shields.io/github/stars/kdrcoding/cdl-practice-quiz?style=flat-square&label=%E2%98%85&color=e8772e) |
 | [lazyscript](https://github.com/kdrcoding/lazyscript) | Kali training toolkit, 100+ security tools behind one command | ![stars](https://img.shields.io/github/stars/kdrcoding/lazyscript?style=flat-square&label=%E2%98%85&color=e8772e) |
+| [PowerShell Helpdesk Toolkit](https://github.com/kdrcoding/powershell-helpdesk-toolkit) | Inventory, network triage and ticket-ready support reports for Windows help desks | ![stars](https://img.shields.io/github/stars/kdrcoding/powershell-helpdesk-toolkit?style=flat-square&label=%E2%98%85&color=e8772e) |
+| [Website Health Checker](https://github.com/kdrcoding/website-health-checker) | DNS, SSL, HTTP, SEO and security-header scan of any website | ![stars](https://img.shields.io/github/stars/kdrcoding/website-health-checker?style=flat-square&label=%E2%98%85&color=e8772e) |
+| [quickmark](https://github.com/kdrcoding/quickmark) | CLI bookmark manager with full-text search, tags and link checking | ![stars](https://img.shields.io/github/stars/kdrcoding/quickmark?style=flat-square&label=%E2%98%85&color=e8772e) |
+| [WordPress PO Translate](https://github.com/kdrcoding/translate-wordpress-web) | Fills missing WordPress .po translations and compiles .mo files | ![stars](https://img.shields.io/github/stars/kdrcoding/translate-wordpress-web?style=flat-square&label=%E2%98%85&color=e8772e) |
 
 ## Tools I use
 
