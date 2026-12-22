@@ -59,7 +59,7 @@ Free Demo at **[esysmax.com/download](https://esysmax.com/download)**, lifetime 
 | Tool | What it does | |
 |---|---|---|
 | [NBT CarPlay](https://github.com/kdrcoding/max-screen-nbt) | One-click CarPlay / Android Auto installer for BMW NBT (iDrive 4) head units | ![stars](https://img.shields.io/github/stars/kdrcoding/max-screen-nbt?style=flat-square&label=%E2%98%85&color=e8772e) |
-| [KDR ENET](https://github.com/kdrcoding/kdr-enet) | Remote BMW coding: the car's laptop shows a code, E-Sys connects as if the car were there | ![stars](https://img.shields.io/github/stars/kdrcoding/kdr-enet?style=flat-square&label=%E2%98%85&color=e8772e) |
+| [MAX Remote](https://github.com/kdrcoding/max-remote) (beta) | Remote BMW coding over an ENET cable: half a megabyte, written in Rust, nobody reaches the car until you press Allow | ![stars](https://img.shields.io/github/stars/kdrcoding/max-remote?style=flat-square&label=%E2%98%85&color=e8772e) |
 | [BMW E-Sys cheat sheet](https://github.com/kdrcoding/bmw-esys-cheat-sheet) | F and G series coding, every code once | ![stars](https://img.shields.io/github/stars/kdrcoding/bmw-esys-cheat-sheet?style=flat-square&label=%E2%98%85&color=e8772e) |
 | [PSdZData share](https://github.com/kdrcoding/psdzdata-share) | One PSdZData folder for E-Sys and BMW's dealer software on one PC, one-step undo | ![stars](https://img.shields.io/github/stars/kdrcoding/psdzdata-share?style=flat-square&label=%E2%98%85&color=e8772e) |
 | [Easy FSC](https://github.com/kdrcoding/easy-fsc) | Telegram bot: BMW FSC files (remote start, Vmax) from your VIN | ![stars](https://img.shields.io/github/stars/kdrcoding/easy-fsc?style=flat-square&label=%E2%98%85&color=e8772e) |
