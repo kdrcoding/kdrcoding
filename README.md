@@ -105,4 +105,4 @@ Free Demo at **[esysmax.com/download](https://esysmax.com/download)**, lifetime 
 Open to IT support, systems and developer roles, and to useful projects.
 
 - 💼 [LinkedIn](https://linkedin.com/in/kadir-r-961994187) · 💬 [Telegram @imkadi](https://t.me/imkadi) · 🌐 [kdrcoding.com](https://kdrcoding.com)
-- 🚗 E-Sys MAX help and licences: [@EsysMaxbot](https://t.me/EsysMaxbot)
+- 🚗 E-Sys MAX licences: [@EsysMaxbot](https://t.me/EsysMaxbot) · Questions: [Telegram group](https://t.me/Esysmaxchat)
