@@ -14,57 +14,82 @@ I build **[E-Sys MAX](https://esysmax.com)** and free Windows tools for BMW codi
 
 </div>
 
----
+## E-Sys MAX: BMW coding in plain English
 
-## About me
+<!-- Pictures come from esysmax.com on purpose: raw.githubusercontent.com often answers 503 and leaves them broken. -->
+<a href="https://esysmax.com"><img src="https://esysmax.com/assets/img/og.png" alt="E-Sys MAX: BMW coding with E-Sys, in plain English" width="100%" /></a>
 
-- 🚗 Founder and developer of **[E-Sys MAX](https://esysmax.com)**, the E-Sys launcher and add-on for BMW F, G and I series coding, with MAX Diag and MAX Practice built in
-- 🛠️ Background in **IT support and systems administration**: Windows, Microsoft 365, Active Directory, networking, PowerShell
-- 🧱 I ship the whole product myself: desktop app, website, Telegram bot, payments, licences and signed updates
-- 🌍 English · Uzbek · Russian · Turkish
+<div align="center">
 
-> Software should install cleanly, say what it is doing, and never surprise the user.
+**Code your own BMW and know what every setting does.** E-Sys MAX works inside BMW E-Sys, for F, G and I series.
 
-## Featured work
+[![Try the free Demo](https://img.shields.io/badge/Try_the_free_Demo-e8772e?style=for-the-badge)](https://esysmax.com/download)
+[![Buy lifetime, $99](https://img.shields.io/badge/Buy_lifetime-%2499_one_time-1f7a3d?style=for-the-badge)](https://esysmax.com/buy)
+[![Ask in Telegram](https://img.shields.io/badge/Ask_in_Telegram-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Esysmaxchat)
 
-<a href="https://esysmax.com"><img src="https://raw.githubusercontent.com/kdrcoding/esysmax-releases/main/screenshots/banner.png" alt="E-Sys MAX: BMW coding with E-Sys, in plain English" width="100%" /></a>
+</div>
 
-### [E-Sys MAX](https://github.com/kdrcoding/esysmax-releases) ![stars](https://img.shields.io/github/stars/kdrcoding/esysmax-releases?style=flat-square&label=%E2%98%85&color=e8772e)
-My main product: the E-Sys launcher and add-on for BMW F and G series coding.
-**142,000+ coding settings in plain English, 13 languages**, ready-made coding changes, what to code for a feature,
-full backups, coding history, fault scan with meanings, service resets and a car report PDF.
-Free Demo at **[esysmax.com/download](https://esysmax.com/download)**, lifetime licence $99.
+- **142,000+ coding settings named**, in 13 languages, including the ones E-Sys shows only as a dot
+- **Ready-made changes** for your car, checked before you code
+- **Full backup and coding history**: see what changed and put an older version back
+- **Fault scan of every module**, with 9,000+ fault codes explained
+- **Service resets**: oil, brakes, brake fluid and new battery registration
+- **Starts every E-Sys version from 3.30 to 26.10**, over an ENET cable or BMW ICOM
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**[MAX Diag](https://esysmax.com/max-diag)**: diagnosis inside E-Sys MAX. Faults, live data, injectors, actuator tests and service resets.
+<a href="https://esysmax.com/max-diag"><img src="https://esysmax.com/assets/img/max-diag-og.jpg" alt="MAX Diag: diagnosis inside E-Sys MAX, with live data, faults and injectors" width="100%" /></a>
 
-<a href="https://esysmax.com/max-diag"><img src="https://raw.githubusercontent.com/kdrcoding/esysmax-releases/main/screenshots/max-diag-overview.jpg" alt="MAX Diag overview" width="100%" /></a>
+**[MAX Diag](https://esysmax.com/max-diag)**, included: faults, live data, injectors, actuator tests and service resets.
 
 </td>
 <td width="50%" valign="top">
 
-**[MAX Practice](https://github.com/kdrcoding/bmw-coding-practice)**: learn BMW coding on a practice car. 41 lessons in 6 levels; your car is never touched.
+<a href="https://esysmax.com/max-practice"><img src="https://esysmax.com/assets/img/max-practice-og.jpg" alt="MAX Practice: learn BMW coding yourself, 41 lessons in 6 levels" width="100%" /></a>
 
-<a href="https://github.com/kdrcoding/bmw-coding-practice"><img src="https://raw.githubusercontent.com/kdrcoding/esysmax-releases/main/screenshots/max-practice-lessons.jpg" alt="MAX Practice lessons" width="100%" /></a>
+**[MAX Practice](https://esysmax.com/max-practice)**: learn on a practice BMW, so your car is never touched. Lesson 1 is free in the Demo.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://esysmax.com/features"><img src="https://esysmax.com/assets/img/hero-cheats.jpg" alt="Coding ideas: ready-made changes with the module and setting each one uses" width="100%" /></a>
+
+**Coding ideas**: pick a change and see exactly what it does.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://esysmax.com/features"><img src="https://esysmax.com/assets/img/hero-faults.jpg" alt="Fault scan: every module with its faults and their state" width="100%" /></a>
+
+**Fault scan**: every module in one go. Nothing is cleared unless you ask.
 
 </td>
 </tr>
 </table>
 
-### Free BMW tools
+| 1 month | 1 year | **Lifetime (best value)** |
+|:---:|:---:|:---:|
+| $39 | $59 | **$99** |
+| All coding tools, 3 lessons | All coding tools, 10 lessons | **All coding tools, all 41 lessons, every update, priority support** |
+
+One-time payments, nothing renews by itself. The Demo is free, with no card and no time limit.
+**[Get the free Demo](https://esysmax.com/download)** · **[Buy E-Sys MAX](https://esysmax.com/buy)** · [What's new](https://esysmax.com/changelog)
+
+## Free BMW tools
 
 | Tool | What it does | |
 |---|---|---|
-| [NBT CarPlay](https://github.com/kdrcoding/max-screen-nbt) | One-click CarPlay / Android Auto installer for BMW NBT (iDrive 4) head units | ![stars](https://img.shields.io/github/stars/kdrcoding/max-screen-nbt?style=flat-square&label=%E2%98%85&color=e8772e) |
+| [NBT CarPlay](https://github.com/kdrcoding/bmw-headunit-carplay) | CarPlay and Android Auto installer for BMW iDrive head units: CIC, NBT and EntryNav2 | ![stars](https://img.shields.io/github/stars/kdrcoding/bmw-headunit-carplay?style=flat-square&label=%E2%98%85&color=e8772e) |
 | [MAX Remote](https://github.com/kdrcoding/max-remote) (beta) | Remote BMW coding over an ENET cable: half a megabyte, written in Rust, nobody reaches the car until you press Allow | ![stars](https://img.shields.io/github/stars/kdrcoding/max-remote?style=flat-square&label=%E2%98%85&color=e8772e) |
 | [BMW E-Sys cheat sheet](https://github.com/kdrcoding/bmw-esys-cheat-sheet) | F and G series coding, every code once | ![stars](https://img.shields.io/github/stars/kdrcoding/bmw-esys-cheat-sheet?style=flat-square&label=%E2%98%85&color=e8772e) |
 | [PSdZData share](https://github.com/kdrcoding/psdzdata-share) | One PSdZData folder for E-Sys and BMW's dealer software on one PC, one-step undo | ![stars](https://img.shields.io/github/stars/kdrcoding/psdzdata-share?style=flat-square&label=%E2%98%85&color=e8772e) |
 | [Easy FSC](https://github.com/kdrcoding/easy-fsc) | Telegram bot: BMW FSC files (remote start, Vmax) from your VIN | ![stars](https://img.shields.io/github/stars/kdrcoding/easy-fsc?style=flat-square&label=%E2%98%85&color=e8772e) |
 
-### Other projects
+## Other projects
 
 | Project | What it does | |
 |---|---|---|
@@ -75,6 +100,15 @@ Free Demo at **[esysmax.com/download](https://esysmax.com/download)**, lifetime 
 | [Website Health Checker](https://github.com/kdrcoding/website-health-checker) | DNS, SSL, HTTP, SEO and security-header scan of any website | ![stars](https://img.shields.io/github/stars/kdrcoding/website-health-checker?style=flat-square&label=%E2%98%85&color=e8772e) |
 | [quickmark](https://github.com/kdrcoding/quickmark) | CLI bookmark manager with full-text search, tags and link checking | ![stars](https://img.shields.io/github/stars/kdrcoding/quickmark?style=flat-square&label=%E2%98%85&color=e8772e) |
 | [WordPress PO Translate](https://github.com/kdrcoding/translate-wordpress-web) | Fills missing WordPress .po translations and compiles .mo files | ![stars](https://img.shields.io/github/stars/kdrcoding/translate-wordpress-web?style=flat-square&label=%E2%98%85&color=e8772e) |
+
+## About me
+
+- 🚗 Founder and developer of **[E-Sys MAX](https://esysmax.com)**, the E-Sys launcher and add-on for BMW F, G and I series coding, with MAX Diag and MAX Practice built in
+- 🛠️ Background in **IT support and systems administration**: Windows, Microsoft 365, Active Directory, networking, PowerShell
+- 🧱 I ship the whole product myself: desktop app, website, Telegram bot, payments, licences and signed updates
+- 🌍 English · Uzbek · Russian · Turkish
+
+> Software should install cleanly, say what it is doing, and never surprise the user.
 
 ## Tools I use
 
